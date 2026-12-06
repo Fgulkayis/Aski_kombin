@@ -1,0 +1,8 @@
+# Python 3.10 - 3.12 önerilir (TensorFlow henüz her yeni Python sürümünü desteklemeyebilir).
+# Kurulum:  pip install -r requirements.txt
+tensorflow>=2.16
+numpy
+pandas
+pillow
+scikit-learn
+matplotlib

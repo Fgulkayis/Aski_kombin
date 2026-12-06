@@ -1,0 +1,28 @@
+name: aski
+description: "Askı - dolabındaki kıyafetlerle hava durumuna ve etkinliğe göre kombin öneren uygulama."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3          # telefondaki yerel veritabanı (dolap burada saklanır)
+  path_provider: ^2.1.4    # uygulamanın dosya klasörünü bulur (fotoğraflar buraya kopyalanır)
+  path: ^1.9.0
+  image_picker: ^1.1.2     # kamera / galeriden fotoğraf seçme
+  http: ^1.2.2             # hava durumu isteği
+  image: ^4.2.0            # fotoğrafı küçültme ve piksel okuma (renk analizi)
+  flutter_litert: ^4.1.1   # TFLite modelini çalıştırır (tflite_flutter'ın bakımı süren halefi)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model/    # model.tflite ve labels.txt buradan yüklenir

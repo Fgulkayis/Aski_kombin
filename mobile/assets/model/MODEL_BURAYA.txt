@@ -1,0 +1,7 @@
+Bu klasöre model.tflite dosyası gelecek.
+
+Modeli ml/ klasöründeki 02 ve 03 numaralı betiklerle eğitince
+03_convert_tflite.py dosyayı OTOMATİK olarak buraya kopyalar.
+
+Model olmadan da uygulama çalışır: kıyafet eklerken kategoriyi kendin seçersin.
+labels.txt dosyasının sırası ALFABETİK kalmalı; değiştirme.

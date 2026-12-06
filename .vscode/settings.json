@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/ml/.venv/bin/python",
+  "python.testing.unittestEnabled": true,
+  "python.testing.unittestArgs": ["-v", "-s", "./ml", "-p", "test_*.py"],
+  "editor.formatOnSave": true,
+  "[dart]": { "editor.rulers": [100] },
+  "files.exclude": { "**/__pycache__": true }
+}

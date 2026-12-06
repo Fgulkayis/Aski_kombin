@@ -1,0 +1,7 @@
+dress
+outerwear
+pants
+shoes
+skirt_shorts
+sweater
+top

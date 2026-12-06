@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+ml/data/raw/*
+!ml/data/raw/.gitkeep
+ml/data/prepared/
+ml/outputs/
+ml/own_photos/*/*
+!ml/own_photos/*/.gitkeep
+
+# Flutter / Dart
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins*
+mobile/.packages
+mobile/pubspec.lock
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/ios/Pods/
+
+# Model (büyük dosya; istersen repoya ekleyebilirsin, o zaman bu satırı sil)
+mobile/assets/model/model.tflite
+
+.DS_Store

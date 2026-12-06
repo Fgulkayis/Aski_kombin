@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Askı (Flutter)",
+      "request": "launch",
+      "type": "dart",
+      "cwd": "mobile"
+    },
+    {
+      "name": "Kural motoru demosu (Python)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "rule_engine.demo",
+      "cwd": "${workspaceFolder}/ml"
+    }
+  ]
+}
